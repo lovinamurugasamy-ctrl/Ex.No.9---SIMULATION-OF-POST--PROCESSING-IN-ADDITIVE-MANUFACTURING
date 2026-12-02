@@ -1,6 +1,6 @@
-# Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
+# Ex.No. 7 - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE: 02.12.2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -46,9 +46,12 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1521" height="657" alt="Screenshot 2026-12-02 194703" src="https://github.com/user-attachments/assets/c4236e20-b4e5-4d68-a081-268ed261e115" />
+<img width="1487" height="695" alt="Screenshot 2026-12-02 194616" src="https://github.com/user-attachments/assets/f03dc88c-96d6-4c5d-bc46-2247629453fd" />
+<img width="1522" height="631" alt="Screenshot 2026-12-02 194747" src="https://github.com/user-attachments/assets/e48a70d5-0e97-4631-a80d-c4d53dc95f5b" />
 
-### Name:
-### Register Number:
+### Name: LOVINA.M
+### Register Number: 26019116
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
